@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #fff0f3;
+            font-family: sans-serif;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        #yes { background: #ff4d6d; color: white; }
+    </style>
+</head>
+<body>
+
+    <div class="card" id="box">
+        <h1>I'm Sorry daddy lanceyyy pleasee 🥺🥺🥺</h1>
+        <p>Can you forgive me?</p>
+        <button id="yes" onclick="done()">Yes</button>
+        <button id="no" onmouseover="move()">No</button>
+    </div>
+
+    <script>
+        function done() {
+            document.getElementById('box').innerHTML = "<h1>Yay! ❤️</h1><p>I love you!</p>";
+        }
+        function move() {
+            const b = document.getElementById('no');
+            b.style.position = 'absolute';
+            b.style.left = Math.random() * (window.innerWidth - 100) + 'px';
+            b.style.top = Math.random() * (window.innerHeight - 50) + 'px';
+        }
+    </script>
+</body>
+</html>
